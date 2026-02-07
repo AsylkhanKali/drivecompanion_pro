@@ -7,6 +7,9 @@ An intelligent iOS driving companion app that monitors driver drowsiness, provid
 DriveCompanion Pro uses advanced computer vision and AI to help keep drivers alert and safe on the road. The app monitors the driver's face in real-time, detects drowsiness events, manages a fatigue risk score, and provides an interactive voice companion for support during drives.
 
 ## ✨ Features
+![WhatsApp Image 2026-02-07 at 20 39 21](https://github.com/user-attachments/assets/c999c098-4d92-4fd0-809e-af24f75b7b84)
+![WhatsApp Image 2026-02-07 at 20 39 22](https://github.com/user-attachments/assets/e7bc2f5e-bb2e-4ac0-ac0e-3fbb1ee3d658)
+![WhatsApp Image 2026-02-07 at 20 39 22 (1)](https://github.com/user-attachments/assets/57b31282-01c8-4fe2-9af1-10b80ff867d7)
 
 ### 1. **Real-Time Drowsiness Detection**
 - Uses the front-facing camera to monitor the driver's face
